@@ -1,0 +1,15 @@
+# Applies only when served at https://xiuerhuahuazi.github.io/robots.txt.
+# Anthropic's documented crawlers/fetchers and older identifiers from MITNC.
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Claude-Web
+User-agent: anthropic-ai
+Disallow: /blog-xiuerhuahuazi$
+Disallow: /blog-xiuerhuahuazi?
+Disallow: /blog-xiuerhuahuazi/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://xiuerhuahuazi.github.io/blog-xiuerhuahuazi/sitemap.xml
